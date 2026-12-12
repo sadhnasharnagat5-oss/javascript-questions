@@ -1,0 +1,1 @@
+# javascript-questions initgit add README.mdgit commit -m first commitgit branch -M maingit remote add origin https://github.com/sadhnasharnagat5-oss/javascript-questions.gitgit push -u origin main
